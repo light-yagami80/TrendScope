@@ -68,11 +68,3 @@ Interactive API documentation is available at:
 
 ### **License**
 This project is open-source and follows the MIT License. 📝
-
-### **Credits**
-- Developed using **Upsonic AI**
-- Powered by **SerpAPI** for real-time search and influencer tracking
-
----
-**Powered by [Upsonic AI](https://upsonic.ai)** 🚀
-
