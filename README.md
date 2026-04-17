@@ -1,8 +1,7 @@
-# 21-Day Agent Series: Day 6
-## **AGENT: Brand & Influencer Monitoring Agent**
+## **AGENT: TrendScope**
 
 ### **Overview**
-The **Brand & Influencer Monitoring Agent** is part of the 21-day AI agent series. This agent leverages SerpAPI to perform real-time brand monitoring, fetching the latest articles and identifying key influencers discussing the brand. This helps businesses track their online presence and potential collaboration opportunities. 🚀📊
+The **TrendScope** is part of the 21-day AI agent series. This agent leverages SerpAPI to perform real-time brand monitoring, fetching the latest articles and identifying key influencers discussing the brand. This helps businesses track their online presence and potential collaboration opportunities. 🚀📊
 
 ### **Features**
 - Accepts a brand or influencer name as input 📌
